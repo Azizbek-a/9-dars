@@ -1,0 +1,262 @@
+
+.container{
+    width: 1440px;
+    height: 4134px;
+    background: white;
+}
+.minibox{
+    width: 1179px;
+    height: 41px;
+    gap: 475px;
+    display: flex;
+    padding: 46px 131px;
+}
+.miniminibox{
+    width: 41px;
+    height: 41px;
+    background: #458FF6;
+    border-radius: 50px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.yozuv{
+    font-family: Mulish;
+    font-weight: 700px;
+    font-size: 26px;
+    color: #FFFFFF;
+}
+.yozuv1{
+    list-style: none;
+    display: flex;
+    font-family: Mulish;
+    font-weight: 400;
+    font-size: 18px;
+    gap: 40px;
+    
+}
+.yozuv1:nth-child(1){
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 18px;
+    color: #1F1534;
+}
+.minibox1{
+    width: 545px;
+    height: 20.17606544494629px;
+    gap: 20px;
+}
+.yozuv2{
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 45px;
+    width: 421.2134704589844px;
+    height: 98.24866485595703px;
+
+}
+.yozuv3{
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 19px;
+    width: 440px;
+    height: 84.21314239501953px;
+
+}
+.knopka{
+    width: 197.7528076171875px;
+    height: 49.124332427978516px;
+    border-radius: 55px;
+    background: white;
+}
+.yozuv4{
+   color: #000;
+}
+.box{
+    display: flex;
+    justify-content: space-between;
+}
+.box1{
+    width: 1180px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.box1:hover{
+     border: 1.4px solid #458FF6
+}
+.yozuv5{
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 35px;
+    width: 212px;
+    height: 56.74357604980469px;
+}
+.yozuv6{
+    width: 952px;
+    height: 60.796688079833984px;
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 18px;
+
+}
+.bigbox5{
+    width: 2500px;
+    height: 1200px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    
+}
+.minibox2{
+    width: 380px;
+    height: 380px;
+    border-radius: 20px;
+    background: #E7E7E7;
+    margin: 100px;
+    padding: 20px 50px;
+    
+}
+.yozuv7{
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 24px;
+    color: black;
+}
+.yozuv8{
+    font-family: Mulish;
+    font-weight: 300;
+    font-size: 16px;
+    width: 280.25px;
+    height: 88.74100494384766px;
+    color: black;
+}
+.yozuv8:hover{
+    color: white;
+}
+.yozuv7:hover{
+    color: white;
+}
+.minibox2:hover{
+    background: #5A98F2;
+}
+.knopka2{
+    width: 200px;
+    height: 56.74357604980469px;
+    border-radius: 55px;
+    border: 1.4px solid #458FF6;
+    margin: 10px 900px;
+     background: white;
+}
+.box2{
+    width: 1180px;
+    height: 466.68115234375px;
+    
+}
+.yozuv9{
+    font-family: Mulish;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    width: 536px;
+    height: 74px;
+    margin: 50px 900px;
+}
+.minibox3{
+    width: 628px;
+    height: 469.14776611328125px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.minibox4{
+    width: 435px;
+    height: 396.26556396484375px;
+    border-radius: 55px;
+
+}
+.yozuv10{
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 36px;
+    width: 434.9771728515625px;
+    height: 113.48715209960938px;
+
+}
+.yozuv11{
+    font-family: Mulish;
+font-weight: 300;
+font-size: 18px;
+width: 434.9771728515625px;
+height: 121.59337615966797px;
+color: #7D7987;
+
+}
+.knopka3{
+     width: 200px;
+    height: 56.74357604980469px;
+    border-radius: 55px;
+    border: 1.4px solid #458FF6;
+    background: white;
+}
+.yozuv12{
+    width: 462px;
+    height: 56.74357604980469px;
+    color: black;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 36px;
+    margin:  50px 700px;
+}
+.minibox5{
+    width: 1180px;
+    height: 516px;
+    gap: 20px;
+    margin: 0px 50px;
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+}
+.yozuv13{
+    width: 251px;
+    height: 64px;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 21px;
+    color: black;
+
+}
+.yozuv14{
+    font-family: Mulish;
+    font-weight: 300px;
+    font-size: 16;
+    width: 266px;
+    height: 84px;
+    color: #7D7987;
+
+}
+.yozuv15{
+    font-family: Mulish;
+font-weight: 600;
+font-size: 17px;
+width: 87px;
+height: 28px;
+color: #4089ED;
+
+
+}
+.knopka4{
+     width: 200px;
+    height: 56.74357604980469px;
+    border-radius: 55px;
+    border: 1.4px solid #458FF6;
+   background-color:white;
+    margin:  20px 700px;
+}
+.knopka:hover{
+    background: blue;
+}
+.yozuv4:hover{
+color: white;
+}
